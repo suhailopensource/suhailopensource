@@ -122,10 +122,6 @@ const suhail = {
 <!--START_SECTION:activity-->
 1. 💪 Opened PR [#12](https://github.com/scute-db/scutedb/pull/12) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
 2. 💪 Opened PR [#11](https://github.com/scute-db/scutedb/pull/11) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
-3. 🗣 Commented on [#2](https://github.com/suhailopensource/review-demo/pull/2#issuecomment-6635545768) in [suhailopensource/review-demo](https://github.com/suhailopensource/review-demo)
-4. 👀 Reviewed [#2](https://github.com/suhailopensource/review-demo/pull/2) in [suhailopensource/review-demo](https://github.com/suhailopensource/review-demo)
-5. 💪 Opened PR [#2](https://github.com/suhailopensource/review-demo/pull/2) in [suhailopensource/review-demo](https://github.com/suhailopensource/review-demo)
-6. 🗣 Commented on [#1](https://github.com/suhailopensource/review-demo/pull/1#issuecomment-6635222059) in [suhailopensource/review-demo](https://github.com/suhailopensource/review-demo)
 <!--END_SECTION:activity-->
 
 ---
