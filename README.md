@@ -86,7 +86,7 @@ const suhail = {
 | `2026-08-12` | **[up-for-grabs/up-for-grabs.net](https://github.com/up-for-grabs/up-for-grabs.net)** | `6.0k` | List prefID on up-for-grabs.net with curated good-first-issues | [`#5992`](https://github.com/up-for-grabs/up-for-grabs.net/pull/5992) |
 | `2026-08-07` | **[etro-js/etro](https://github.com/etro-js/etro)** | `1.2k` | Clear the transform effect's scratch canvas between frames | [`#363`](https://github.com/etro-js/etro/pull/363) |
 | `2026-08-06` | **[etro-js/etro](https://github.com/etro-js/etro)** | `1.2k` | Skip redundant per-frame canvas reset on visual layers | [`#362`](https://github.com/etro-js/etro/pull/362) |
-| `2026-08-04` | **[directus/directus](https://github.com/directus/directus)** | `38k` | Allow single-row translation updates that include key and language | [`#28001`](https://github.com/directus/directus/pull/28001) |
+| `2026-08-04` | **[directus/directus](https://github.com/directus/directus)** | `39k` | Allow single-row translation updates that include key and language | [`#28001`](https://github.com/directus/directus/pull/28001) |
 | `2026-07-30` | **[TryGhost/Ghost](https://github.com/TryGhost/Ghost)** | `55k` | Fixed feature image alt text silently disappearing when too long | [`#29681`](https://github.com/TryGhost/Ghost/pull/29681) |
 | `2026-07-30` | **[eclipse-theia/theia](https://github.com/eclipse-theia/theia)** | `21k` | Update application toolbar enablement on widget and context changes | [`#17833`](https://github.com/eclipse-theia/theia/pull/17833) |
 | `2026-07-30` | **[VoidenHQ/voiden](https://github.com/VoidenHQ/voiden)** | `1.9k` | Parse YAML env files in runner --env option | [`#523`](https://github.com/VoidenHQ/voiden/pull/523) |
