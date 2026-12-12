@@ -83,7 +83,7 @@ const suhail = {
 | `2026-08-24` | **[GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals)** | `8.7k` | Fix spurious CLS report of 0 after bfcache restore | [`#786`](https://github.com/GoogleChrome/web-vitals/pull/786) |
 | `2026-08-18` | **[VoidenHQ/voiden](https://github.com/VoidenHQ/voiden)** | `2.0k` | Highlight only the current File Explorer selection | [`#549`](https://github.com/VoidenHQ/voiden/pull/549) |
 | `2026-08-17` | **[VoidenHQ/voiden](https://github.com/VoidenHQ/voiden)** | `2.0k` | Keep File Explorer highlight in sync with the active file | [`#530`](https://github.com/VoidenHQ/voiden/pull/530) |
-| `2026-08-12` | **[up-for-grabs/up-for-grabs.net](https://github.com/up-for-grabs/up-for-grabs.net)** | `6.1k` | List prefID on up-for-grabs.net with curated good-first-issues | [`#5992`](https://github.com/up-for-grabs/up-for-grabs.net/pull/5992) |
+| `2026-08-12` | **[up-for-grabs/up-for-grabs.net](https://github.com/up-for-grabs/up-for-grabs.net)** | `6.0k` | List prefID on up-for-grabs.net with curated good-first-issues | [`#5992`](https://github.com/up-for-grabs/up-for-grabs.net/pull/5992) |
 | `2026-08-07` | **[etro-js/etro](https://github.com/etro-js/etro)** | `1.2k` | Clear the transform effect's scratch canvas between frames | [`#363`](https://github.com/etro-js/etro/pull/363) |
 | `2026-08-06` | **[etro-js/etro](https://github.com/etro-js/etro)** | `1.2k` | Skip redundant per-frame canvas reset on visual layers | [`#362`](https://github.com/etro-js/etro/pull/362) |
 | `2026-08-04` | **[directus/directus](https://github.com/directus/directus)** | `39k` | Allow single-row translation updates that include key and language | [`#28001`](https://github.com/directus/directus/pull/28001) |
@@ -120,8 +120,7 @@ const suhail = {
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#12](https://github.com/scute-db/scutedb/pull/12) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
-2. 💪 Opened PR [#11](https://github.com/scute-db/scutedb/pull/11) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+_Quiet week — check the merged PRs above._
 <!--END_SECTION:activity-->
 
 ---
