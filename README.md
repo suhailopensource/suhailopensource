@@ -24,11 +24,11 @@
 <br><br>
 
 <!--START_SECTION:stats-->
-<img src="https://img.shields.io/badge/Merged%20PRs-25-8957E5?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=white" alt="stat" />
+<img src="https://img.shields.io/badge/Merged%20PRs-27-8957E5?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=white" alt="stat" />
 <img src="https://img.shields.io/badge/OSS%20Projects-9-2EA043?style=for-the-badge&labelColor=0D1117&logo=opensourceinitiative&logoColor=white" alt="stat" />
 <img src="https://img.shields.io/badge/Combined%20Stars-143k%2B-E3B341?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="stat" />
 <img src="https://img.shields.io/badge/Upstream%20Bugs%20Filed-10-DA3633?style=for-the-badge&labelColor=0D1117&logo=gitbook&logoColor=white" alt="stat" />
-<img src="https://img.shields.io/badge/In%20Review-5-0EA5E9?style=for-the-badge&labelColor=0D1117&logo=githubactions&logoColor=white" alt="stat" />
+<img src="https://img.shields.io/badge/In%20Review-9-0EA5E9?style=for-the-badge&labelColor=0D1117&logo=githubactions&logoColor=white" alt="stat" />
 <!--END_SECTION:stats-->
 
 </div>
@@ -67,6 +67,8 @@ const suhail = {
 <!--START_SECTION:oss-->
 | Merged | Project | ★ | What shipped | PR |
 | :---: | :--- | :---: | :--- | :---: |
+| `2026-12-18` | **[scute-db/scutedb](https://github.com/scute-db/scutedb)** | `2` | Make the buffer pool and the disk B+Tree safe for many goroutines | [`#12`](https://github.com/scute-db/scutedb/pull/12) |
+| `2026-12-18` | **[scute-db/scutedb](https://github.com/scute-db/scutedb)** | `2` | Add a buffer pool and move the B+Tree onto disk | [`#11`](https://github.com/scute-db/scutedb/pull/11) |
 | `2026-10-09` | **[scute-db/scutedb](https://github.com/scute-db/scutedb)** | `2` | Add internal/pagestore: page allocation, a free list, and crash-safe checkpoints | [`#10`](https://github.com/scute-db/scutedb/pull/10) |
 | `2026-10-05` | **[GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals)** | `8.7k` | Fix negative resourceLoadDuration in LCP attribution | [`#803`](https://github.com/GoogleChrome/web-vitals/pull/803) |
 | `2026-09-26` | **[scute-db/scutedb](https://github.com/scute-db/scutedb)** | `2` | Add internal/nodepage: the on-disk byte layout of a B+Tree node | [`#9`](https://github.com/scute-db/scutedb/pull/9) |
@@ -120,7 +122,12 @@ const suhail = {
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-_Quiet week — check the merged PRs above._
+1. 💪 Opened PR [#18](https://github.com/scute-db/scutedb/pull/18) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+2. 💪 Opened PR [#17](https://github.com/scute-db/scutedb/pull/17) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+3. 💪 Opened PR [#16](https://github.com/scute-db/scutedb/pull/16) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+4. 💪 Opened PR [#15](https://github.com/scute-db/scutedb/pull/15) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+5. 💪 Opened PR [#14](https://github.com/scute-db/scutedb/pull/14) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+6. 💪 Opened PR [#13](https://github.com/scute-db/scutedb/pull/13) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
 <!--END_SECTION:activity-->
 
 ---
