@@ -27,7 +27,7 @@
 <img src="https://img.shields.io/badge/Merged%20PRs-34-8957E5?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=white" alt="stat" />
 <img src="https://img.shields.io/badge/OSS%20Projects-9-2EA043?style=for-the-badge&labelColor=0D1117&logo=opensourceinitiative&logoColor=white" alt="stat" />
 <img src="https://img.shields.io/badge/Combined%20Stars-144k%2B-E3B341?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="stat" />
-<img src="https://img.shields.io/badge/Upstream%20Bugs%20Filed-10-DA3633?style=for-the-badge&labelColor=0D1117&logo=gitbook&logoColor=white" alt="stat" />
+<img src="https://img.shields.io/badge/Upstream%20Bugs%20Filed-11-DA3633?style=for-the-badge&labelColor=0D1117&logo=gitbook&logoColor=white" alt="stat" />
 <img src="https://img.shields.io/badge/In%20Review-2-0EA5E9?style=for-the-badge&labelColor=0D1117&logo=githubactions&logoColor=white" alt="stat" />
 <!--END_SECTION:stats-->
 
@@ -92,7 +92,7 @@ const suhail = {
 | `2026-08-24` | **[GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals)** | `8.7k` | Fix spurious CLS report of 0 after bfcache restore | [`#786`](https://github.com/GoogleChrome/web-vitals/pull/786) |
 | `2026-08-18` | **[VoidenHQ/voiden](https://github.com/VoidenHQ/voiden)** | `2.0k` | Highlight only the current File Explorer selection | [`#549`](https://github.com/VoidenHQ/voiden/pull/549) |
 | `2026-08-17` | **[VoidenHQ/voiden](https://github.com/VoidenHQ/voiden)** | `2.0k` | Keep File Explorer highlight in sync with the active file | [`#530`](https://github.com/VoidenHQ/voiden/pull/530) |
-| `2026-08-12` | **[up-for-grabs/up-for-grabs.net](https://github.com/up-for-grabs/up-for-grabs.net)** | `6.1k` | List prefID on up-for-grabs.net with curated good-first-issues | [`#5992`](https://github.com/up-for-grabs/up-for-grabs.net/pull/5992) |
+| `2026-08-12` | **[up-for-grabs/up-for-grabs.net](https://github.com/up-for-grabs/up-for-grabs.net)** | `6.0k` | List prefID on up-for-grabs.net with curated good-first-issues | [`#5992`](https://github.com/up-for-grabs/up-for-grabs.net/pull/5992) |
 | `2026-08-07` | **[etro-js/etro](https://github.com/etro-js/etro)** | `1.2k` | Clear the transform effect's scratch canvas between frames | [`#363`](https://github.com/etro-js/etro/pull/363) |
 | `2026-08-06` | **[etro-js/etro](https://github.com/etro-js/etro)** | `1.2k` | Skip redundant per-frame canvas reset on visual layers | [`#362`](https://github.com/etro-js/etro/pull/362) |
 | `2026-08-04` | **[directus/directus](https://github.com/directus/directus)** | `39k` | Allow single-row translation updates that include key and language | [`#28001`](https://github.com/directus/directus/pull/28001) |
@@ -112,6 +112,7 @@ const suhail = {
 <!--START_SECTION:issues-->
 | Reported | Project | The bug I found | Status |
 | :---: | :--- | :--- | :---: |
+| `2026-12-24` | **[GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals)** | [onCLS() can report a much smaller CLS when it's called late](https://github.com/GoogleChrome/web-vitals/issues/838) | 🔎 Open |
 | `2026-10-09` | **[nocodb/nocodb](https://github.com/nocodb/nocodb)** | [Bug: Earliest/Latest Date aggregation shows "Invalid Date" for 15 of 19 DateTime field formats](https://github.com/nocodb/nocodb/issues/14804) | ✅ Fixed |
 | `2026-10-08` | **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** | [\[Bug\] removeBase64Images deletes text and table cells when a non-base64 data:image comes before a base64 image on the same line](https://github.com/firecrawl/firecrawl/issues/5022) | 🔎 Open |
 | `2026-09-05` | **[getsentry/sentry-javascript](https://github.com/getsentry/sentry-javascript)** | [Remix: Trailing-underscore route segments leak into transaction names](https://github.com/getsentry/sentry-javascript/issues/24119) | ✅ Fixed |
@@ -129,12 +130,12 @@ const suhail = {
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#20](https://github.com/scute-db/scutedb/pull/20) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
-2. 🗣 Commented on [#19](https://github.com/scute-db/scutedb/pull/19#issuecomment-7866221655) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
-3. 💪 Opened PR [#19](https://github.com/scute-db/scutedb/pull/19) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
-4. 💪 Opened PR [#18](https://github.com/scute-db/scutedb/pull/18) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
-5. 💪 Opened PR [#17](https://github.com/scute-db/scutedb/pull/17) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
-6. 💪 Opened PR [#16](https://github.com/scute-db/scutedb/pull/16) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+1. ❗ Opened issue [#838](https://github.com/GoogleChrome/web-vitals/issues/838) in [GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals)
+2. 💪 Opened PR [#20](https://github.com/scute-db/scutedb/pull/20) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+3. 🗣 Commented on [#19](https://github.com/scute-db/scutedb/pull/19#issuecomment-7866221655) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+4. 💪 Opened PR [#19](https://github.com/scute-db/scutedb/pull/19) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+5. 💪 Opened PR [#18](https://github.com/scute-db/scutedb/pull/18) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+6. 💪 Opened PR [#17](https://github.com/scute-db/scutedb/pull/17) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
 <!--END_SECTION:activity-->
 
 ---
