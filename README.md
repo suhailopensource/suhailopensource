@@ -24,7 +24,7 @@
 <br><br>
 
 <!--START_SECTION:stats-->
-<img src="https://img.shields.io/badge/Merged%20PRs-34-8957E5?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=white" alt="stat" />
+<img src="https://img.shields.io/badge/Merged%20PRs-36-8957E5?style=for-the-badge&labelColor=0D1117&logo=git&logoColor=white" alt="stat" />
 <img src="https://img.shields.io/badge/OSS%20Projects-9-2EA043?style=for-the-badge&labelColor=0D1117&logo=opensourceinitiative&logoColor=white" alt="stat" />
 <img src="https://img.shields.io/badge/Combined%20Stars-144k%2B-E3B341?style=for-the-badge&labelColor=0D1117&logo=github&logoColor=white" alt="stat" />
 <img src="https://img.shields.io/badge/Upstream%20Bugs%20Filed-11-DA3633?style=for-the-badge&labelColor=0D1117&logo=gitbook&logoColor=white" alt="stat" />
@@ -67,6 +67,8 @@ const suhail = {
 <!--START_SECTION:oss-->
 | Merged | Project | ★ | What shipped | PR |
 | :---: | :--- | :---: | :--- | :---: |
+| `2026-12-26` | **[scute-db/scutedb](https://github.com/scute-db/scutedb)** | `2` | 0x14: Write-ahead log | [`#22`](https://github.com/scute-db/scutedb/pull/22) |
+| `2026-12-26` | **[scute-db/scutedb](https://github.com/scute-db/scutedb)** | `2` | 0x13: Durability, and the lie of Write() | [`#21`](https://github.com/scute-db/scutedb/pull/21) |
 | `2026-12-19` | **[scute-db/scutedb](https://github.com/scute-db/scutedb)** | `2` | Bring steps 0x0C to 0x12 into main | [`#20`](https://github.com/scute-db/scutedb/pull/20) |
 | `2026-12-19` | **[scute-db/scutedb](https://github.com/scute-db/scutedb)** | `2` | 0x12: queries, a planner, update and delete | [`#18`](https://github.com/scute-db/scutedb/pull/18) |
 | `2026-12-19` | **[scute-db/scutedb](https://github.com/scute-db/scutedb)** | `2` | 0x11: non-unique indexes, lists and bitmaps | [`#17`](https://github.com/scute-db/scutedb/pull/17) |
@@ -130,12 +132,12 @@ const suhail = {
 ### ⚡ Recent activity
 
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#838](https://github.com/GoogleChrome/web-vitals/issues/838) in [GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals)
-2. 💪 Opened PR [#20](https://github.com/scute-db/scutedb/pull/20) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
-3. 🗣 Commented on [#19](https://github.com/scute-db/scutedb/pull/19#issuecomment-7866221655) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
-4. 💪 Opened PR [#19](https://github.com/scute-db/scutedb/pull/19) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
-5. 💪 Opened PR [#18](https://github.com/scute-db/scutedb/pull/18) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
-6. 💪 Opened PR [#17](https://github.com/scute-db/scutedb/pull/17) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+1. 💪 Opened PR [#22](https://github.com/scute-db/scutedb/pull/22) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+2. 💪 Opened PR [#21](https://github.com/scute-db/scutedb/pull/21) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+3. ❗ Opened issue [#838](https://github.com/GoogleChrome/web-vitals/issues/838) in [GoogleChrome/web-vitals](https://github.com/GoogleChrome/web-vitals)
+4. 💪 Opened PR [#20](https://github.com/scute-db/scutedb/pull/20) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+5. 🗣 Commented on [#19](https://github.com/scute-db/scutedb/pull/19#issuecomment-7866221655) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
+6. 💪 Opened PR [#19](https://github.com/scute-db/scutedb/pull/19) in [scute-db/scutedb](https://github.com/scute-db/scutedb)
 <!--END_SECTION:activity-->
 
 ---
